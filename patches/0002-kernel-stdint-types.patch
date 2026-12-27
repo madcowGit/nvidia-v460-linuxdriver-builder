@@ -1,0 +1,12 @@
+--- a/common/inc/nv-ioctl-numa.h
++++ b/common/inc/nv-ioctl-numa.h
+@@ -37,1 +37,8 @@
+-#include <stdint.h>
++#ifdef __KERNEL__
++#include <linux/types.h>
++typedef __u64 uint64_t;
++typedef __u32 uint32_t;
++typedef __s32 int32_t;
++#else
++#include <stdint.h>
++#endif

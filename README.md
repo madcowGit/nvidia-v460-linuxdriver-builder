@@ -1,6 +1,6 @@
 # NVIDIA v470 Kernel Driver Automated Patch & Build
 
-Automated GitHub Actions workflow to fetch, patch, compile, and test the legacy **NVIDIA v470 driver** (`v470.256.02`) against modern Linux kernels (such as Linux Kernel 6.x+).
+Automated GitHub Actions workflow to fetch, patch, and compile the legacy **NVIDIA v470 driver** (`v470.256.02`) against the current GitHub Actions runner kernel, including newer Linux kernels.
 
 ---
 
@@ -24,7 +24,7 @@ This repository automates the compilation test cycle:
 
 ### Running via GitHub Actions
 1. Push this repository to GitHub or trigger it manually under the **Actions** tab using `workflow_dispatch`.
-2. The workflow will run on `ubuntu-latest` (or your target kernel build environment).
+2. The workflow runs on `ubuntu-latest` and applies compatibility patches for the runner's kernel APIs.
 3. Once completed, check the workflow run summary to download the auto-generated **`nvidia-v470-auto-patch`** artifact.
 
 ### Repository Layout
