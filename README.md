@@ -18,6 +18,7 @@ This repository automates the compilation test cycle:
 ## References
 * Last official supported nVidia drivers for GT755M (on my iMac 27" 14.2): https://www.nvidia.com/en-us/drivers/details/226760/
 * I used Gemini to build a workflow from these steps: [How to Compile Old NVIDIA Drivers for Newer Linux Kernels](https://codingwithspike.wordpress.com/2026/01/26/how-to-compile-old-nvidia-drivers-for-newer-linux-kernels/)
+* Linux 7.0 compatibility patch adapted from [haxllo/nvidia-470xx-linux-7.0](https://github.com/haxllo/nvidia-470xx-linux-7.0/tree/a21e571f1301a8e7f7fbb0f0a6f3b827093bda8a), licensed under GPL-2.0 (license included in `patches/LICENSE-GPL-2.0.txt`).
 ---
 
 ## 🛠️ Usage
