@@ -1,5 +1,5 @@
---- a/common/inc/nv-ioctl-numa.h
-+++ b/common/inc/nv-ioctl-numa.h
+--- a/kernel/common/inc/nv-ioctl-numa.h
++++ b/kernel/common/inc/nv-ioctl-numa.h
 @@ -37,1 +37,8 @@
 -#include <stdint.h>
 +#ifdef __KERNEL__
